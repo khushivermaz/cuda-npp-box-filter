@@ -1,0 +1,55 @@
+=== CUDA NPP Box Filter Image Processor ===
+Configuration:
+  Input directory : input
+  Output directory: output
+  Filter size     : 5x5
+  Max images      : 20
+
+Found 20 image(s) to process.
+
+Processing: input/img_000.png [512x512]
+Saved:      output/filtered_img_000.png
+Processing: input/img_001.png [512x512]
+Saved:      output/filtered_img_001.png
+Processing: input/img_002.png [512x512]
+Saved:      output/filtered_img_002.png
+Processing: input/img_003.png [512x512]
+Saved:      output/filtered_img_003.png
+Processing: input/img_004.png [512x512]
+Saved:      output/filtered_img_004.png
+Processing: input/img_005.png [512x512]
+Saved:      output/filtered_img_005.png
+Processing: input/img_006.png [512x512]
+Saved:      output/filtered_img_006.png
+Processing: input/img_007.png [512x512]
+Saved:      output/filtered_img_007.png
+Processing: input/img_008.png [512x512]
+Saved:      output/filtered_img_008.png
+Processing: input/img_009.png [512x512]
+Saved:      output/filtered_img_009.png
+Processing: input/img_010.png [512x512]
+Saved:      output/filtered_img_010.png
+Processing: input/img_011.png [512x512]
+Saved:      output/filtered_img_011.png
+Processing: input/img_012.png [512x512]
+Saved:      output/filtered_img_012.png
+Processing: input/img_013.png [512x512]
+Saved:      output/filtered_img_013.png
+Processing: input/img_014.png [512x512]
+Saved:      output/filtered_img_014.png
+Processing: input/img_015.png [512x512]
+Saved:      output/filtered_img_015.png
+Processing: input/img_016.png [512x512]
+Saved:      output/filtered_img_016.png
+Processing: input/img_017.png [512x512]
+Saved:      output/filtered_img_017.png
+Processing: input/img_018.png [512x512]
+Saved:      output/filtered_img_018.png
+Processing: input/img_019.png [512x512]
+Saved:      output/filtered_img_019.png
+
+=== Summary ===
+Images processed successfully: 20
+Images failed                : 0
+Total GPU time               : 12.453 ms
+Average per image            : 0.623 ms
